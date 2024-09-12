@@ -1,0 +1,1 @@
+All decision are made with some or other data.
